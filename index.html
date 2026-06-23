@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Macrotrack — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f9f9f9;
+      color: #1c1c1e;
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+    .container { max-width: 680px; margin: 0 auto; }
+    header { margin-bottom: 48px; }
+    header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 6px; }
+    header p { color: #6e6e73; font-size: 0.95rem; }
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 40px 0 10px;
+      color: #1c1c1e;
+    }
+    p { margin-bottom: 12px; color: #3a3a3c; }
+    ul { margin: 8px 0 12px 20px; color: #3a3a3c; }
+    ul li { margin-bottom: 6px; }
+    a { color: #007aff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .divider { border: none; border-top: 1px solid #e5e5ea; margin: 40px 0; }
+    footer { color: #8e8e93; font-size: 0.875rem; margin-top: 60px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Macrotrack Privacy Policy</h1>
+      <p>Last updated: June 2026</p>
+    </header>
+
+    <p>Macrotrack is a personal nutrition tracker. Your data belongs to you and stays on your device or your personal iCloud account. This policy explains what data the app uses and why.</p>
+
+    <hr class="divider">
+
+    <h2>Data stored on your device and iCloud</h2>
+    <p>The following is stored locally and synced to your private iCloud account via CloudKit:</p>
+    <ul>
+      <li>Meal log entries (food name, macros, date, meal type)</li>
+      <li>Nutrition goals and profile settings</li>
+      <li>Body weight entries</li>
+      <li>Custom foods and favorites</li>
+      <li>Pantry items imported from grocery orders</li>
+      <li>App preferences and settings</li>
+    </ul>
+    <p>This data is only accessible to you. Agave Labs cannot see, access, or sell it.</p>
+
+    <h2>Camera and Photos</h2>
+    <p>Macrotrack requests camera and photo library access so you can photograph meals for AI nutrition analysis. Photos are sent directly to the AI service you configure (Google Gemini or Anthropic Claude) using your own API key. Photos are not stored on any Macrotrack server — there is no Macrotrack server.</p>
+
+    <h2>Microphone and Speech Recognition</h2>
+    <p>Macrotrack requests microphone access so you can describe meals by voice. Voice input is transcribed using Apple's on-device speech recognition and is not sent to any third-party service by Macrotrack.</p>
+
+    <h2>Apple Health</h2>
+    <p>If you enable the Health integration, Macrotrack reads health data (workouts, weight, sleep, heart rate) from Apple Health to personalize coaching suggestions, and writes your logged nutrition data back to Apple Health. This data never leaves your device through Macrotrack.</p>
+
+    <h2>Third-party AI services (your own keys)</h2>
+    <p>Macrotrack supports AI-powered features using API keys you provide:</p>
+    <ul>
+      <li><strong>Anthropic Claude</strong> — used to describe meals in text, parse grocery orders, and power the AI coach</li>
+      <li><strong>Google Gemini</strong> — used to analyze meal photos</li>
+    </ul>
+    <p>Your API keys are stored securely in your device's Keychain. When you use an AI feature, your meal description or photo is sent to that provider under their own privacy policy. Macrotrack does not proxy, log, or store these requests.</p>
+
+    <h2>Food search</h2>
+    <p>Food nutrition data is fetched from:</p>
+    <ul>
+      <li><strong>USDA FoodData Central</strong> — a public US government database</li>
+      <li><strong>Open Food Facts</strong> — an open-source food database</li>
+      <li><strong>FatSecret</strong> — used for branded product lookups</li>
+    </ul>
+    <p>These requests include only the food name you searched. No personal information is included.</p>
+
+    <h2>Analytics and advertising</h2>
+    <p>Macrotrack collects no analytics. There are no ads. Your data is never sold or shared with third parties.</p>
+
+    <h2>Children</h2>
+    <p>Macrotrack is not directed at children under 13 and does not knowingly collect data from children.</p>
+
+    <hr class="divider">
+
+    <h2>Contact</h2>
+    <p>Questions about this policy? Email <a href="mailto:shawn@rezaustin.com">shawn@rezaustin.com</a></p>
+
+    <footer>
+      <p>© 2026 Agave Labs. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
